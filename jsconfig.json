@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@layouts/*": ["src/layouts/*"],
+      "@core/*": ["src/core/*"],
+      "@api/*": ["src/core/api/*"],
+      "@config/*": ["src/core/config/*"],
+      "@app/*": ["src/app/*"],
+      "@assets/*": ["src/assets/*"],
+      "@shared/*": ["src/shared/*"],
+      "@hooks/*": ["src/shared/hooks/*"],
+      "@utils/*": ["src/shared/utils/*"],
+      "@styles/*": ["src/shared/styles/*"],
+      "@shared_components/*": ["src/shared/components/*"],
+      "@features/*": ["src/features/*"]
+    }
+  }
+}
